@@ -83,5 +83,36 @@
       "forras_nev": "Britannica - A Rothschild család története",
       "forras_url": "https://britannica.com"
     }
+  ],
+    "Háttér: Kik és miért gyártanak konteókat?": [
+    {
+      "cim": "1. Állami dezinformáció és geopolitikai hadviselés",
+      "konteó": "A nagy leleplező elméletek független, igazságkereső civilektől származnak, akik felnyitják az emberek szemét.",
+      "tenyek": "Történelmileg bizonyított, hogy titkosszolgálatok gyakran indítanak elméleteket a rivális hatalmak gyengítésére. Klasszikus példa a szovjet KGB 'Operation INFEKTION' nevű kampánya az 1980-as években, amely azt terjesztette, hogy a HIV-vírust az amerikai hadsereg fejlesztette ki. A cél a nyugati intézményekbe és a tudományba vetett bizalom aláásása, valamint a társadalmi megosztottság szítása.",
+      "forras_nev": "CIA / Külügyminisztériumi archívum - Operation INFEKTION",
+      "forras_url": "https://state.gov"
+    },
+    {
+      "cim": "2. Anyagi haszonszerzés (A dezinformációs iparág)",
+      "konteó": "Az alternatív tartalomgyártók és 'szakértők' önzetlenül, saját kockázatukra osztják meg a tiltott tudást.",
+      "tenyek": "A félelem és a felháborodás generálja a legnagyobb kattintásszámot a közösségi médiában. A konteógyártók jelentős része üzleti modellként működteti ezt: reklámbevételekből, előfizetésekből, könyveladásokból, valamint 'csodaszerek', túlélőfelszerelések és alternatív étrend-kiegészítők értékesítéséből gazdagszik meg.",
+      "forras_nev": "Center for Countering Digital Hate (CCDH) jelentések",
+      "forras_url": "https://counterhate.com"
+    },
+    {
+      "cim": "3. Belpolitikai figyelemelterelés és bűnbakképzés",
+      "konteó": "A láthatatlan háttérhatalmakról szóló történetek megmagyarázzák, miért nem javul az emberek életszínvonala.",
+      "tenyek": "Politikai mozgalmak és vezetők gyakran használnak összeesküvés-elméleteket arra, hogy komplex gazdasági vagy társadalmi problémákra (pl. infláció, járványok, válságok) egyszerű, külső ellenséget mutassanak fel. Így elterelik a figyelmet a saját döntéseikről, és összekovácsolják a saját táborukat egy 'mi kontra ők' narratívával.",
+      "forras_nev": "Oxford University - Politikai dezinformációs kutatások",
+      "forras_url": "https://ox.ac.uk"
+    },
+    {
+      "cim": "4. Pszichológiai okok: Kontrolligény és mintázatkeresés",
+      "konteó": "Aki megkérdőjelezi a hivatalos verziót, az tisztábban lát, mint a 'birka' többség.",
+      "tenyek": "A pszichológiai kutatások szerint az emberek krízishelyzetekben (terrortámadás, járvány, földrengés) nehezen fogadják el, hogy egyetlen apró esemény vagy véletlen ekkora pusztítást okozhat (arányossági torzítás). Egy mindent irányító háttérhatalom feltételezése paradox módon megnyugtatóbb: azt az illúziót kelti, hogy a világban rend van, és valaki irányít – ráadásul a konteóban hívő ember 'beavatottnak', különlegesnek érezheti magát.",
+      "forras_nev": "American Psychological Association (APA) - Összeesküvés-elméletek pszichológiája",
+      "forras_url": "https://apa.org"
+    }
   ]
+
 }
