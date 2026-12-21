@@ -113,6 +113,25 @@
       "forras_nev": "American Psychological Association (APA) - Összeesküvés-elméletek pszichológiája",
       "forras_url": "https://apa.org"
     }
+  ],
+    "Bill Gates és a vakcina-összeesküvések": [
+    {
+      "cim": "Népességcsökkentés és sterilizálás vakcinákkal Afrikában",
+      "konteó": "Bill Gates egy 2010-es előadásán nyíltan bevallotta, hogy új vakcinákkal 10–15%-kal akarja csökkenteni a Föld lakosságát, és alapítványa sterilizáló oltásokkal mérgezi az afrikaiakat.",
+      "tenyek": "A vád egy 2010-es TED-előadás szándékosan félreértelmezett mondatán alapul. Gates valójában arról beszélt, hogy a javuló egészségügy és a védőoltások csökkentik a gyermekhalandóságot – és a demográfiai adatok szerint minden országban, ahol több gyermek éri meg a felnőttkort, a szülők önként vállalnak kevesebb gyermeket, így lassul a túlnépesedés üteme. A valóságban a Gates Alapítvány és partnerei (pl. Gavi) több mint 80-120 millió életet mentettek meg az oltási programokkal és a malária elleni küzdelemmel, drasztikusan visszaszorítva a gyermekbénulást és a kanyarót.",
+      "erdek": "Oltásellenes influenszerek, alternatív gyógymódokat és 'méregtelenítő' szereket árusító vállalkozások, valamint politikai populisták, akik a pandémia alatti félelmeket kihasználva növelték az elérésüket és a bevételeiket.",
+      "forras_nev": "Reuters Fact Check & Gates Foundation eredmények",
+      "forras_url": "https://reuters.com"
+    },
+    {
+      "cim": "Mikrochip beültetése a COVID-19 oltásokkal",
+      "konteó": "A vakcinák folyékony mikrochipeket tartalmaznak, amelyekkel Bill Gates az 5G hálózaton keresztül nyomon követi és irányítja az embereket.",
+      "tenyek": "A konteó alapja egy félreértett interjú és egy MIT-kutatás, amely láthatatlan, bőr alatti tintával (kvantumpontokkal) rögzítette volna a papíralapú oltási kiskönyvek adatait a fejlődő országokban – ennek semmi köze nem volt nyomkövető chipekhez vagy a COVID-oltásokhoz. A jelenlegi legkisebb RFID chipek sem férnének át egy oltótűn, és energiaforrás nélkül képtelenek lennének GPS-jelet sugározni.",
+      "erdek": "Kattintásvadász közösségi média oldalak és szélsőséges mozgalmak, amelyek a technológiai szorongást és a járványügyi korlátozások miatti frusztrációt fordították át nézettségbe.",
+      "forras_nev": "BBC News - Bill Gates mikrochip tényellenőrzés",
+      "forras_url": "https://www.bbc.com/news/52847648"
+    }
   ]
+
 
 }
