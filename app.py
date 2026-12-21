@@ -22,14 +22,14 @@ st.markdown("Összeesküvés-elméletek vizsgálata tudományos, történelmi é
 st.divider()
 
 # Oldalsáv - Témaválasztás és keresés
-st.sidebar.header("Szűrés")
+st.sidebar.header("Navigáció és Szűrés")
 tema_lista = list(adatok.keys())
 valasztott_tema = st.sidebar.selectbox("Válassz témakört:", tema_lista)
 
-keresoszo = st.sidebar.text_input("Keresés az állítások között:", placeholder="pl. termit, Pentagon, Bush...")
+keresoszo = st.sidebar.text_input("Keresés az állítások között:", placeholder="pl. termit, HAARP, Rothschild...")
 
 # Tartalom megjelenítése
-st.header(f"Téma: {valasztott_tema}")
+st.header(f"📂 Téma: {valasztott_tema}")
 
 kivalasztott_lista = adatok[valasztott_tema]
 talalatok_szama = 0
@@ -47,11 +47,18 @@ for elem in kivalasztott_lista:
             col1, col2 = st.columns(2)
             
             with col1:
-                st.error(f"**A Konteó (Állítás):**\n\n{elem['konteó']}")
+                st.error(f"**❌ A Konteó (Állítás):**\n\n{elem['konteó']}")
                 
             with col2:
-                st.success(f"**A Tények (Bizonyítékok):**\n\n{elem['tenyek']}")
+                st.success(f"**✅ A Tények (Bizonyítékok):**\n\n{elem['tenyek']}")
             
+            # Opcionális kép vagy videó megjelenítése, ha szerepel a JSON-ban
+            if "kep_url" in elem and elem["kep_url"]:
+                st.image(elem["kep_url"], caption="Vizuális bizonyíték / illusztráció", use_container_width=True)
+            
+            if "video_url" in elem and elem["video_url"]:
+                st.video(elem["video_url"])
+                
             st.markdown(f"🔗 **Hiteles forrás:** [{elem['forras_nev']}]({elem['forras_url']})")
 
 if talalatok_szama == 0:
@@ -59,4 +66,4 @@ if talalatok_szama == 0:
 
 # Lábléc
 st.sidebar.divider()
-st.sidebar.info("Tipp: Új konteók hozzáadásához egyszerűen bővítsd a `konteok.json` fájlt a GitHub repóban!")
+st.sidebar.caption("Az alkalmazás nyílt forráskódú. Új cáfolatok a `konteok.json` fájl bővítésével adhatók hozzá.")
