@@ -8,11 +8,12 @@ st.set_page_config(
     layout="wide"
 )
 
-# Adatok betöltése
-@st.cache_data
+# Adatok betöltése (60 másodpercenként frissül a gyorsítótár)
+@st.cache_data(ttl=60)
 def adatok_betoltese():
     with open("konteok.json", "r", encoding="utf-8") as f:
         return json.load(f)
+
 
 adatok = adatok_betoltese()
 
