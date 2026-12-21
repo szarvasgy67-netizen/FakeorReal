@@ -48,6 +48,92 @@
       "tenyek": "Az FBI letartóztatott öt izraeli állampolgárt, akik egy költöztető cégnél dolgoztak és fényképezték a füstölgő tornyokat. A több hónapos alapos FBI-nyomozás és hazugságvizsgálatok után megállapították, hogy semmilyen előzetes tudásuk nem volt a támadásról, és nem álltak kapcsolatban a terroristákkal, ezért kitoloncolták őket vízumtúllépés miatt.",
       "forras_nev": "FBI nyilvánosságra hozott akták (The Vault)",
       "forras_url": "https://fbi.gov"
+    },
+    {
+  "2001. szeptember 11. (Ikertornyok és Pentagon)": [
+    {
+      "cim": "Irányított robbantás és a termit elmélet",
+      "konteó": "A tornyokat előre elhelyezett robbanóanyagokkal és termittel robbantották fel, nem a repülőgépek és a tűz miatt dőltek le.",
+      "tenyek": "A NIST (Nemzeti Szabványügyi és Technológiai Intézet) több éves vizsgálata nem talált robbanóanyag-maradványokat. A tornyok pontosan ott kezdtek el összeroppanni, ahol a repülőgépek becsapódtak (felülről lefelé), nem pedig az alapoknál, ahogy egy irányított robbantásnál történik. A 'termitre' utaló anyagok a festékek és a szerkezeti elemek égéséből származó alumínium- és vas-oxidok voltak.",
+      "forras_nev": "NIST WTC Vizsgálati Jelentés (GYIK)",
+      "forras_url": "https://nist.gov"
+    },
+    {
+      "cim": "Egy repülőgép nem képes ledönteni egy acélvázas felhőkarcolót",
+      "konteó": "A kerozin égési hőmérséklete alacsonyabb, mint az acél olvadáspontja, ezért a tartószerkezet nem olvadhatott meg.",
+      "tenyek": "Az acélnak nem kell folyékonnyá válnia ahhoz, hogy elveszítse a teherbírását. A becsapódás leszakította a tűzálló szigetelést az acélgerendákról. A 800–1000 °C-os tűzben az acél elvesztette szilárdságának nagyjából 50%-át, meghajlott, és behúzta a külső tartóoszlopokat, ami láncreakciószerű összeomláshoz vezetett.",
+      "forras_nev": "Popular Mechanics - 9/11 Mítoszok elemzése",
+      "forras_url": "https://popularmechanics.com"
+    },
+    {
+      "cim": "A Pentagonba nem is repülőgép csapódott",
+      "konteó": "A becsapódás nyoma túl kicsi volt egy Boeing 757-eshez, valójában egy rakéta találta el az épületet.",
+      "tenyek": "Több száz szemtanú látta az alacsonyan szálló utasszállítót, amely kidöntötte az autópálya lámpaoszlopait is. A romok között megtalálták a gép feketedobozait, a futóműveket, a hajtómű alkatrészeit, valamint az utasok és a személyzet DNS-sel azonosított maradványait.",
+      "forras_nev": "9/11 Bizottsági Jelentés",
+      "forras_url": "https://9-11commission.gov"
+    },
+    {
+      "cim": "A tulajdonos meggazdagodott a biztosítási csaláson",
+      "konteó": "Larry Silverstein nem sokkal a támadás előtt kötött terrorizmusra is kiterjedő biztosítást, és hatalmas haszonra tett szert.",
+      "tenyek": "A biztosítást a hitelnyújtó bankok követelték meg a lízingszerződés feltételeként. A hosszas pereskedés után megítélt mintegy 4,55 milliárd dolláros kártérítés teljes egészében a World Trade Center újjáépítésére ment el, ami végül jóval többe került, mint a kifizetett biztosítási összeg.",
+      "forras_nev": "New York Times archívum a biztosítási perekről",
+      "forras_url": "https://nytimes.com"
+    },
+    {
+      "cim": "George W. Bush reakciója az óvodai felolvasáson",
+      "konteó": "Bush elnök azért nem állt fel azonnal a hír hallatán, mert tudott a támadásról és része volt az összeesküvésben.",
+      "tenyek": "Az elnök későbbi beszámolói és a stábtagok tanúvallomásai szerint azért maradt ülve még nagyjából 7 percig, mert nem akart pánikot kelteni a gyerekek és az élőben közvetítő média előtt, miközben a stábja még csak gyűjtötte a pontos információkat a helyzetről.",
+      "forras_nev": "9/11 Bizottság - Elnöki reakciók",
+      "forras_url": "https://9-11commission.gov"
+    },
+    {
+      "cim": "A biztonsági őrök szándékosan engedték át a terroristákat",
+      "konteó": "A repülőtéri biztonsági rendszer belső segítséggel engedte fel a fegyveres gépeltérítőket.",
+      "tenyek": "2001. szeptember 11. előtt az amerikai légügyi szabályozás (FAA) megengedte a 4 hüvelyknél (kb. 10 cm) rövidebb pengéjű kések, így a tapétavágók felvitelét a fedélzetre. A terroristák kihasználták az akkori, laza biztonsági protokollokat, nem volt szükségük belső emberre.",
+      "forras_nev": "TSA és 9/11 Bizottsági vizsgálat",
+      "forras_url": "https://9-11commission.gov"
+    },
+    {
+      "cim": "Moszad ügynökök ünnepelték a tornyok leomlását",
+      "konteó": "Izraeli titkosügynökök előre tudtak a támadásról, és kamerákkal rögzítve ünnepelték a katasztrófát.",
+      "tenyek": "Az FBI letartóztatott öt izraeli állampolgárt, akik egy költöztető cégnél dolgoztak és fényképezték a füstölgő tornyokat. A több hónapos alapos FBI-nyomozás és hazugságvizsgálatok után megállapították, hogy semmilyen előzetes tudásuk nem volt a támadásról, és nem álltak kapcsolatban a terroristákkal, ezért kitoloncolták őket vízumtúllépés miatt.",
+      "forras_nev": "FBI nyilvánosságra hozott akták (The Vault)",
+      "forras_url": "https://fbi.gov"
+    }
+  ],
+  "Chemtrail (Vegyi kondenzcsíkok)": [
+    {
+      "cim": "A tartósan megmaradó csíkok mérgező vegyi permetezések",
+      "konteó": "A normális kondenzcsík másodpercek alatt eltűnik. Ami órákig megmarad és szétterül az égen, az báriumot, alumíniumot és stronciumot tartalmazó, népességirtó vagy időjárás-manipuláló permet.",
+      "tenyek": "A kondenzcsík (contrail) tisztán fizikai jelenség: a hajtóművekből kiáramló forró, vízgőzben gazdag kipufogógáz a -40 °C alatti magaslégkörben azonnal jégkristályokká fagy. Hogy mennyi ideig marad meg, kizárólag a felső légkör páratartalmától és hőmérsékletétől függ. Száraz levegőben gyorsan szublimál (eltűnik), párás, telített levegőben viszont órákig megmarad és fátyolfelhővé (cirrus) terül szét.",
+      "forras_nev": "Harvard Egyetem (Keith Group) - Chemtrail tényellenőrzés",
+      "forras_url": "https://harvard.edu"
+    },
+    {
+      "cim": "Belső fotók bizonyítják a permetező tartályokat a gépeken",
+      "konteó": "Az interneten keringő fotókon hatalmas vegyszertartályok és csőrendszerek láthatók utasszállító gépek belsejében.",
+      "tenyek": "Ezek a fotók kivétel nélkül új repülőgéptípusok (pl. Boeing 747, 777 vagy Airbus A380) tesztrepüléseiről készültek. A tartályokban egyszerű víz van, amelyet a mérnökök átpumpálnak a tartályok között, hogy szimulálják az utasok mozgását és a súlypont eltolódását a repülésbiztonsági tesztek során.",
+      "forras_nev": "Reuters Fact Check - Ballaszttartályok",
+      "forras_url": "https://reuters.com"
+    }
+  ],
+  "HAARP és a törökországi földrengés fények": [
+    {
+      "cim": "A HAARP idézte elő a 2023-as törökországi földrengést (fényjelenségek)",
+      "konteó": "A földrengés előtt az égen látható kékes villanások bizonyítják, hogy az amerikai HAARP ionoszféra-kutató állomás tektonikus fegyverként mesterséges rengést generált.",
+      "tenyek": "A HAARP rádióhullámai csak az ionoszférát (80-600 km magasságban) képesek minimálisan melegíteni, semmilyen fizikai hatásuk nincs a földkéreg mélyén lévő tektonikus lemezekre (és a létesítmény 2015 óta a Nyílt Napok keretében bárki által látogatható egyetemi kutatóhely). A rengés előtti fények (Earthquake Lights - EQL) ismert természeti jelenségek: a kőzetek hatalmas nyomás alatti súrlódása elektromos töltéseket (piezoelektromos hatás) szabadít fel, illetve a rengés első hullámai által elszakított magasfeszültségű távvezetékek ívkisülései okozzák a villanásokat.",
+      "forras_nev": "USGS (Amerikai Földtani Intézet) - Földrengés fények",
+      "forras_url": "https://usgs.gov"
+    }
+  ],
+  "Rothschild család és a háttérhatalom": [
+    {
+      "cim": "A Rothschild család birtokolja a világ vagyonának felét és a jegybankokat",
+      "konteó": "A család titokban irányítja a világ összes központi bankját, és egyetlen gigantikus, több száz billió dolláros vagyonnal mozgatja a globális politikát.",
+      "tenyek": "Bár a 19. században valóban a világ leggazdagabb bankárcsaládja voltak, a vagyonuk az elmúlt 150 évben az öröklések, a világháborúk (vagyonelkobzások) és a modern tőkepiacok átalakulása miatt teljesen szétaprózódott több száz leszármazott között. Ma a családhoz köthető pénzintézetek (pl. Rothschild & Co) közepes méretű befektetési tanácsadó cégek, amelyek a közelében sincsenek a modern óriásoknak (mint a BlackRock, a Vanguard vagy a JPMorgan). A jegybankok (pl. Fed, EKB) állami felügyelet alatt álló intézmények, nem a család magántulajdonai.",
+      "forras_nev": "Britannica - A Rothschild család története",
+      "forras_url": "https://britannica.com"
     }
   ]
 }
+
